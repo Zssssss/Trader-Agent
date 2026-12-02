@@ -1,0 +1,35 @@
+# 索引与缓存（可重新生成，不要入库）
+_bm25.pkl
+__pycache__/
+*.pyc
+
+# 运行期产物
+_sessions/
+*.log
+_raw.json
+_bf*.json
+_ag.json
+_loop.json
+_rp.json
+_tax.json
+_tri.json
+_wlfi*.json
+prompt_capture.json
+prompt_turn1.json
+_kol_out.json
+_final.json
+_kol_profile.json
+_pb.json
+
+# 预览截图（本地生成）
+preview_*.png
+
+# 评测基线（L3 结果随模型波动，不入库；L1/L2 基线入库）
+eval/_l3_result.json
+
+# 环境
+.env
+.env.*
+*.env
+.venv/
+venv/

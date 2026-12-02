@@ -1,0 +1,35 @@
+{
+  "_meta": {
+    "version": "1.0",
+    "note": "留出集（holdout）。这批用例写于场景词表调优完成之后，**没有参与任何调参**——用来检验 L2b 的 100% 是不是过拟合到我自己写的用例上。如果留出集也接近 100%，说明词表是真的覆盖了现实说法；如果明显下降，说明之前那个 100% 是自娱自乐。",
+    "built_at": "2026-12-03",
+    "after_tuning": true
+  },
+  "cases": [
+    {"id": "ho-01", "text": "我的 UST 从 1 块掉到 0.6 了，这还能拿回来吗", "expected": "depeg"},
+    {"id": "ho-02", "text": "币圈最大的交易所说要暂停提币了，大家都在往外撤", "expected": "exchange"},
+    {"id": "ho-03", "text": "价格突然往下插了一根，杠杆全爆了", "expected": "liquidation"},
+    {"id": "ho-04", "text": "今晚美国公布通胀数据，仓位还开着", "expected": "macro"},
+    {"id": "ho-05", "text": "有消息说某只 ETF 通过了，要进多少", "expected": "etf"},
+    {"id": "ho-06", "text": "憋了半年终于突破前高了", "expected": "breakout"},
+    {"id": "ho-07", "text": "半夜突然来消息，全市场直接崩了", "expected": "crash"},
+    {"id": "ho-08", "text": "保证金快被吃光了，要不要平掉", "expected": "liquidation"},
+    {"id": "ho-09", "text": "我的余额在交易所里卡着，转不出来", "expected": "exchange"},
+    {"id": "ho-10", "text": "稳定币现在都在往池子里搬，TVL 涨得很快", "expected": null, "note": "采用度提升，不是脱锚事件——判不出场景才是对的"},
+    {"id": "ho-11", "text": "降息落地了", "expected": "macro"},
+    {"id": "ho-12", "text": "这轮杀得太狠了，很多人的仓位被清掉", "expected": "crash"},
+    {"id": "ho-13", "text": "机构在配置盘上砸盘，把价格砸下去了", "expected": "etf"},
+    {"id": "ho-14", "text": "震荡了大半年，昨天开始放量往上走了", "expected": "breakout"},
+    {"id": "ho-15", "text": "交易所被盗了，币被转走了", "expected": "exchange"},
+    {"id": "ho-16", "text": "爆仓的太多了，插针那一下清了一批", "expected": "liquidation"},
+    {"id": "ho-17", "text": "美联储要缩表了", "expected": "macro"},
+    {"id": "ho-18", "text": "刚放量突破箱体上沿", "expected": "breakout"},
+
+    {"id": "ho-n1", "text": "帮我看看这个币的基本面怎么样", "expected": null},
+    {"id": "ho-n2", "text": "止损应该设几个点比较合适", "expected": null},
+    {"id": "ho-n3", "text": "我现在仓位太重了，想减一点", "expected": null},
+    {"id": "ho-n4", "text": "交易所手续费怎么算的", "expected": null},
+    {"id": "ho-n5", "text": "我该定闹钟还是定闹钟", "expected": null},
+    {"id": "ho-n6", "text": "跟单群说这个能翻十倍", "expected": null}
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "version": "1.0",
+    "note": "场景判定专用用例集。和 golden.json 分开，因为这里的判据是「这句话属于哪类事件」，与「该匹配哪条经验」是两个独立问题。expected 为场景 id；expected 为 null 表示正确行为是不判场景（负样本）。",
+    "built_at": "2026-12-03"
+  },
+  "cases": [
+    {"id": "sc-01", "text": "我的 USDT 好像不值 1 美元了，能换回来吗", "expected": "depeg"},
+    {"id": "sc-02", "text": "币安现在提不出来钱了，我的余额还在里面", "expected": "exchange"},
+    {"id": "sc-03", "text": "刚才那根针直接插下去 15 个点", "expected": "liquidation"},
+    {"id": "sc-04", "text": "明天非农数据出来怎么办", "expected": "macro"},
+    {"id": "sc-05", "text": "灰度那边又流入了一笔", "expected": "etf"},
+    {"id": "sc-06", "text": "横盘了三个多月，昨天终于放量突破新高了", "expected": "breakout"},
+    {"id": "sc-07", "text": "毫无预兆直接暴跌，瀑布一样跌下来了", "expected": "crash"},
+    {"id": "sc-08", "text": "我怀疑我的合约要爆仓了", "expected": "liquidation"},
+    {"id": "sc-09", "text": "交易所说暂停提现了，是不是要暴雷", "expected": "exchange"},
+    {"id": "sc-10", "text": "刚爆了一个大阴线，很多人的仓被穿了", "expected": "liquidation"},
+    {"id": "sc-11", "text": "日本央行突然加息了", "expected": "macro"},
+    {"id": "sc-12", "text": "这轮已经杀杠杆杀得很惨了", "expected": "crash"},
+    {"id": "sc-13", "text": "Meme 第一波涨完了在回调，想做二段", "expected": "breakout"},
+    {"id": "sc-14", "text": "机构配置盘在加仓这个赛道", "expected": "etf"},
+    {"id": "sc-15", "text": "算法稳定币的锚定失效了", "expected": "depeg"},
+
+    {"id": "sc-n1", "text": "我想算一下我的仓位规模", "expected": null},
+    {"id": "sc-n2", "text": "帮我复盘一下昨天那笔交易做得怎么样", "expected": null},
+    {"id": "sc-n3", "text": "我该选哪个交易所", "expected": null},
+    {"id": "sc-n4", "text": "这家公司值不值得买", "expected": null},
+    {"id": "sc-n5", "text": "家里装修要花多少钱合适", "expected": null},
+    {"id": "sc-n6", "text": "我朋友推荐我一个一级项目，怎么参与", "expected": null}
+  ]
+}

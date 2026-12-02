@@ -1,0 +1,65 @@
+=== 视图一：经验类型分布（跨场景的判断规则）===
+
+博主                 总  风控仓位   择时周期   标的筛选   识别证伪   执行纪律   信息工具   其他    
+----------------------------------------------------------------------
+agintender        16  8      1      1      3      ·      1      2     
+xiaomu            16  6      3      5      ·      ·      1      1     
+thankucrypto      15  6      5      ·      ·      1      2      1     
+vida_bwe          14  4      2      2      1      2      ·      3     
+wallstreet0name   14  5      4      1      1      1      1      1     
+web3feng          14  4      1      2      2      3      2      ·     
+kuigas            13  1      1      5      1      2      2      1     
+0xsun             12  5      1      4      ·      ·      2      ·     
+cj                11  4      ·      5      ·      1      ·      1     
+michael-liu       11  2      6      1      1      ·      1      ·     
+0xmagnolia        10  3      2      4      ·      ·      1      ·     
+yourquantguy      10  4      1      2      ·      3      ·      ·     
+ztzzbtc           10  3      ·      6      1      ·      ·      ·     
+0xcryptowizard     9  3      1      4      ·      ·      1      ·     
+17zxhold           9  4      2      1      ·      1      1      ·     
+coolish            9  3      2      1      1      1      1      ·     
+metabape           9  3      1      ·      ·      5      ·      ·     
+
+各类型人数：
+  风控仓位   17 人  agintender、xiaomu、thankucrypto、vida_bwe、wallstreet0name、web3feng、kuigas…
+  择时周期   15 人  agintender、xiaomu、thankucrypto、vida_bwe、wallstreet0name、web3feng、kuigas…
+  标的筛选   15 人  agintender、xiaomu、vida_bwe、wallstreet0name、web3feng、kuigas、0xsun…
+  识别证伪    8 人  agintender、vida_bwe、wallstreet0name、web3feng、kuigas、michael-liu、ztzzbtc…
+  执行纪律   10 人  thankucrypto、vida_bwe、wallstreet0name、web3feng、kuigas、cj、yourquantguy…
+  信息工具   12 人  agintender、xiaomu、thankucrypto、wallstreet0name、web3feng、kuigas、0xsun…
+  其他      7 人  agintender、xiaomu、thankucrypto、vida_bwe、wallstreet0name、kuigas、cj
+
+全部经验合计：202 条 / 17 位
+
+
+=== 视图二：能落到具体场景的经验（严格判定）===
+
+博主                 总  稳定币脱  交易所暴  插针与连  宏观冲击  ETF   主升浪启  黑天鹅闪  通用   
+---------------------------------------------------------------------
+agintender        16  1     1     2     ·     1     1     1     9    
+xiaomu            16  1     1     2     1     1     1     1     8    
+thankucrypto      15  1     1     1     2     1     3     ·     6    
+vida_bwe          14  1     2     2     1     1     ·     1     6    
+wallstreet0name   14  ·     1     1     1     2     2     ·     7    
+web3feng          14  1     1     1     ·     1     ·     1     9    
+kuigas            13  1     ·     1     ·     1     1     ·     9    
+0xsun             12  ·     ·     1     ·     1     ·     1     9    
+cj                11  ·     1     2     ·     ·     ·     ·     8    
+michael-liu       11  1     1     1     ·     1     3     ·     4    
+0xmagnolia        10  ·     1     ·     ·     ·     1     ·     8    
+yourquantguy      10  ·     ·     1     ·     ·     ·     ·     9    
+ztzzbtc           10  1     ·     1     ·     1     ·     1     6    
+0xcryptowizard     9  ·     ·     1     ·     1     ·     ·     7    
+17zxhold           9  ·     ·     ·     ·     ·     ·     ·     9    
+coolish            9  ·     ·     1     ·     ·     3     ·     5    
+metabape           9  1     ·     1     ·     ·     ·     ·     7    
+
+各场景覆盖人数：
+  稳定币脱锚       9 人  agintender、xiaomu、thankucrypto、vida_bwe、web3feng、kuigas…
+  交易所暴雷       9 人  agintender、xiaomu、thankucrypto、vida_bwe、wallstreet0name、web3feng…
+  插针与连环清算    15 人  agintender、xiaomu、thankucrypto、vida_bwe、wallstreet0name、web3feng…
+  宏观冲击（加息/    4 人  xiaomu、thankucrypto、vida_bwe、wallstreet0name
+  ETF / 机构   11 人  agintender、xiaomu、thankucrypto、vida_bwe、wallstreet0name、web3feng…
+  主升浪启动       8 人  agintender、xiaomu、thankucrypto、wallstreet0name、kuigas、michael-liu…
+  黑天鹅闪崩       6 人  agintender、xiaomu、vida_bwe、web3feng、0xsun、ztzzbtc
+  通用         17 人  agintender、xiaomu、thankucrypto、vida_bwe、wallstreet0name、web3feng…

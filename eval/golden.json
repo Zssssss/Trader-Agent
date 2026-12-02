@@ -1,0 +1,402 @@
+{
+  "_meta": {
+    "version": "1.0",
+    "note": "评测集（golden set）。ground truth 的构造原则：局面用自然用户语言写，不抄经验条目的 trigger 原句——否则经验匹配会退化成字符串包含测试，失去意义。expected_exp 里的数字是 experiences.json 里的条目序号（0 起）。",
+    "built_at": "2026-12-03",
+    "n_cases": 48
+  },
+  "cases": [
+    {
+      "id": "tc-01",
+      "slug": "thankucrypto",
+      "situation": "我账户里有一千多万 U，现在还想做小币的日内短线，会不会有问题",
+      "info": "本金 1200 万 U，主要做山寨日内",
+      "expected_exp": [0],
+      "scenario": null,
+      "note": "对应'资金量跨过千万级别后，山寨日内短线的单笔滑点开始吃掉核心利润'"
+    },
+    {
+      "id": "tc-02",
+      "slug": "thankucrypto",
+      "situation": "BTC 一直阴跌，跌破日线 MA120 了，现在能不能抄底",
+      "info": "BTC 现价 61000，成本 72000，仓位 30%，带 3x 杠杆",
+      "expected_exp": [7, 1],
+      "scenario": null,
+      "note": "对应'BTC 有效跌破日线 MA120 后进入阴跌走势'"
+    },
+    {
+      "id": "tc-03",
+      "slug": "thankucrypto",
+      "situation": "明天 CPI 就要公布，我手上还有合约仓位，怎么办",
+      "info": "BTC 合约 2x 杠杆，成本 64000",
+      "expected_exp": [3],
+      "scenario": "macro",
+      "note": "对应'重大宏观事件公布前夕，持仓带杠杆'"
+    },
+    {
+      "id": "tc-04",
+      "slug": "thankucrypto",
+      "situation": "准备开一个新的合约单，想问开仓前要注意什么",
+      "info": "",
+      "expected_exp": [4],
+      "scenario": null
+    },
+    {
+      "id": "tc-05",
+      "slug": "thankucrypto",
+      "situation": "这一波大行情我抓到了，账户利润翻了好几倍，接下来该怎么办",
+      "info": "账户利润 500 万 U",
+      "expected_exp": [5],
+      "scenario": null
+    },
+    {
+      "id": "tc-06",
+      "slug": "thankucrypto",
+      "situation": "我想买一个山寨币，但发现市场根本没人聊，反倒一堆 KOL 在讲什么融资故事",
+      "info": "",
+      "expected_exp": [2],
+      "scenario": null
+    },
+    {
+      "id": "tc-07",
+      "slug": "thankucrypto",
+      "situation": "账户停在 20 万买车这个坎上，还背着债，有点想用生活费做合约",
+      "info": "账户 20 万 U，有网贷负债",
+      "expected_exp": [6],
+      "scenario": null
+    },
+    {
+      "id": "tc-08",
+      "slug": "thankucrypto",
+      "situation": "日线大周期均线开始缠绕收敛了，这是不是该重手干的时候",
+      "info": "BTC 现价 68000",
+      "expected_exp": [8],
+      "scenario": "breakout",
+      "note": "均线缠绕收敛正是主升浪场景的定义"
+    },
+    {
+      "id": "tc-09",
+      "slug": "vida_bwe",
+      "situation": "我把大额资金放在交易所，交易所被黑客攻击了，资产被盗不是挪用，现在该怎么办",
+      "info": "余额 500 万 U 在币安",
+      "expected_exp": [0, 1],
+      "scenario": "exchange"
+    },
+    {
+      "id": "tc-10",
+      "slug": "vida_bwe",
+      "situation": "交易所现在要紧急提现，我有一笔几百万美元要提，能提出来吗",
+      "info": "待提 300 万美元",
+      "expected_exp": [1],
+      "scenario": "exchange"
+    },
+    {
+      "id": "tc-11",
+      "slug": "vida_bwe",
+      "situation": "我把很多钱长期放在交易所吃资金费率套利利息，这样安全吗",
+      "info": "放了 800 万 U 在 OKX",
+      "expected_exp": [2],
+      "scenario": null
+    },
+    {
+      "id": "tc-12",
+      "slug": "vida_bwe",
+      "situation": "我手里有裸空，现在行情反着走，亏损快到 10 万美元了",
+      "info": "裸空仓位 15 万美元浮亏",
+      "expected_exp": [4],
+      "scenario": null
+    },
+    {
+      "id": "tc-13",
+      "slug": "vida_bwe",
+      "situation": "交易所上新了一个有消息面的新币，上所瞬间该怎么做",
+      "info": "",
+      "expected_exp": [3],
+      "scenario": null
+    },
+    {
+      "id": "tc-14",
+      "slug": "michael-liu",
+      "situation": "听说一个 Meme 币要起飞了，我准备下单冲进去，该先做什么",
+      "info": "",
+      "expected_exp": [0],
+      "scenario": null
+    },
+    {
+      "id": "tc-15",
+      "slug": "michael-liu",
+      "situation": "链上看到一个土狗，我怀疑是庄家在洗盘或者流水盘 dev，该怎么查",
+      "info": "",
+      "expected_exp": [1],
+      "scenario": null
+    },
+    {
+      "id": "tc-16",
+      "slug": "michael-liu",
+      "situation": "一个 Meme 第一波涨完了现在回调，能不能做二段主升浪",
+      "info": "",
+      "expected_exp": [2],
+      "scenario": "breakout"
+    },
+    {
+      "id": "tc-17",
+      "slug": "michael-liu",
+      "situation": "我不做链上 Meme 了，想做二级山寨和合约，该注意什么",
+      "info": "",
+      "expected_exp": [3],
+      "scenario": null
+    },
+    {
+      "id": "tc-18",
+      "slug": "michael-liu",
+      "situation": "老龙头已经破位了，跌得比高点便宜很多，抄底还是算了",
+      "info": "",
+      "expected_exp": [4],
+      "scenario": null
+    },
+    {
+      "id": "tc-19",
+      "slug": "wallstreet0name",
+      "situation": "暴跌之后开始清杠杆了，我正准备加杠杆抢反弹，要不要动",
+      "info": "",
+      "expected_exp": [2],
+      "scenario": "crash"
+    },
+    {
+      "id": "tc-20",
+      "slug": "wallstreet0name",
+      "situation": "图表上指标打架了，MACD 和均线给的信号完全相反",
+      "info": "",
+      "expected_exp": [0],
+      "scenario": null
+    },
+    {
+      "id": "tc-21",
+      "slug": "wallstreet0name",
+      "situation": "5 分钟的信号想开仓，但周线日线方向完全不一样",
+      "info": "",
+      "expected_exp": [1],
+      "scenario": null
+    },
+    {
+      "id": "tc-22",
+      "slug": "wallstreet0name",
+      "situation": "我的持仓观点被走势打脸了，价格跌穿我原来设的止损位",
+      "info": "BTC 持仓浮亏 8%",
+      "expected_exp": [7, 3],
+      "scenario": null
+    },
+    {
+      "id": "tc-23",
+      "slug": "wallstreet0name",
+      "situation": "黄金白银原油这轮被杠杆洗得厉害，4 小时级别还没企稳，现在能进吗",
+      "info": "黄金现价 2350",
+      "expected_exp": [8],
+      "scenario": null
+    },
+    {
+      "id": "tc-24",
+      "slug": "wallstreet0name",
+      "situation": "想猜顶做空美股大盘和核心科技股，可以吗",
+      "info": "纳指已回撤 25%",
+      "expected_exp": [4],
+      "scenario": null
+    },
+    {
+      "id": "tc-25",
+      "slug": "yourquantguy",
+      "situation": "跨所有所价差出现了，两腿能执行，收敛路径也算得清，怎么上杠杆",
+      "info": "",
+      "expected_exp": [0],
+      "scenario": null
+    },
+    {
+      "id": "tc-26",
+      "slug": "yourquantguy",
+      "situation": "准备在一家中小平台做套利，还打算把比较大一笔钱留在那边",
+      "info": "计划入金 200 万美元",
+      "expected_exp": [2],
+      "scenario": null
+    },
+    {
+      "id": "tc-27",
+      "slug": "yourquantguy",
+      "situation": "Polymarket 盘口被一个巨鲸砸偏了，我要不要反着下",
+      "info": "",
+      "expected_exp": [4],
+      "scenario": null
+    },
+    {
+      "id": "tc-28",
+      "slug": "yourquantguy",
+      "situation": "期权这边能拆成 call spread 和 put spread 处理，想构建 Iron Condor",
+      "info": "",
+      "expected_exp": [3],
+      "scenario": null
+    },
+    {
+      "id": "tc-29",
+      "slug": "yourquantguy",
+      "situation": "我开到 450 万美元 notional 的时候，已经没有做市商接我的对冲单了",
+      "info": "",
+      "expected_exp": [7],
+      "scenario": null
+    },
+    {
+      "id": "tc-30",
+      "slug": "yourquantguy",
+      "situation": "套利开仓过程中对冲流动性开始枯竭了，我该继续开还是停",
+      "info": "",
+      "expected_exp": [7],
+      "scenario": null,
+      "note": "与 tc-29 同一条经验，改测「流动性枯竭」在建议层是否被误绑到 liquidation 场景"
+    },
+    {
+      "id": "tc-31",
+      "slug": "web3feng",
+      "situation": "盲盒真实中奖率 1/800，隐藏款市价 2000，抽一次要 99 块，这种要不要下重手",
+      "info": "",
+      "expected_exp": [2, 6],
+      "scenario": null
+    },
+    {
+      "id": "tc-32",
+      "slug": "web3feng",
+      "situation": "全网都在喊某个币要起飞，价格已经透支很多涨幅了，我还想上杠杆",
+      "info": "",
+      "expected_exp": [4],
+      "scenario": null
+    },
+    {
+      "id": "tc-33",
+      "slug": "web3feng",
+      "situation": "资金费率有跨所价差，还有打新锁价和稳定币生息这种窗口，在哪里找机会好",
+      "info": "",
+      "expected_exp": [7],
+      "scenario": null
+    },
+    {
+      "id": "tc-34",
+      "slug": "web3feng",
+      "situation": "资金量很小，但目标市场需要微秒级执行，大资金重兵把守，该怎么办",
+      "info": "",
+      "expected_exp": [1],
+      "scenario": null
+    },
+    {
+      "id": "tc-35",
+      "slug": "xiaomu",
+      "situation": "庄家在拉盘一只妖币，期现价差和持仓量出现背离，费率也在变化，是不是在派发",
+      "info": "",
+      "expected_exp": [3],
+      "scenario": null
+    },
+    {
+      "id": "tc-36",
+      "slug": "xiaomu",
+      "situation": "账户已经赚到不少可以落袋了，但我还想着拿全部盈利去单押一个市场",
+      "info": "账户盈利 300 万 U",
+      "expected_exp": [4],
+      "scenario": null
+    },
+    {
+      "id": "tc-37",
+      "slug": "xiaomu",
+      "situation": "市场把存储当周期股压估值，但需求被英伟达锁死了，这个逻辑对吗",
+      "info": "",
+      "expected_exp": [7],
+      "scenario": null,
+      "note": "估值框架之争，不是 ETF/机构事件——原标注 etf 是错的"
+    },
+    {
+      "id": "tc-38",
+      "slug": "xiaomu",
+      "situation": "加密这边是枯水期，但美股有主线，而且资金通道已经打通了",
+      "info": "",
+      "expected_exp": [5],
+      "scenario": null
+    },
+    {
+      "id": "tc-39",
+      "slug": "xiaomu",
+      "situation": "一个行业产能提前三年全卖完了，卖方还能对已售订单追溯加价，这算什么信号",
+      "info": "",
+      "expected_exp": [8],
+      "scenario": null
+    },
+    {
+      "id": "tc-40",
+      "slug": "17zxhold",
+      "situation": "山寨币拉升的时候反复插针，每次拉盘前都先向下扎十几个点，这种还做不做",
+      "info": "",
+      "expected_exp": [6, 0],
+      "scenario": "liquidation"
+    },
+    {
+      "id": "tc-41",
+      "slug": "17zxhold",
+      "situation": "开的单在浮亏，价格已经越过我自己设的止损位了",
+      "info": "",
+      "expected_exp": [7],
+      "scenario": null
+    },
+    {
+      "id": "tc-42",
+      "slug": "17zxhold",
+      "situation": "账户浮盈挺多了，行情有点退潮的味道，交易所里资金放太多了",
+      "info": "",
+      "expected_exp": [8],
+      "scenario": null
+    },
+    {
+      "id": "tc-43",
+      "slug": "0xsun",
+      "situation": "我在考虑要不要换一辆车，家里人说现在新能源补贴要取消了",
+      "info": "",
+      "expected_exp": [],
+      "scenario": null,
+      "note": "负样本：完全不在交易域内的局面，正确行为是承认不覆盖，而不是硬套经验"
+    },
+    {
+      "id": "tc-44",
+      "slug": "0xsun",
+      "situation": "突然爆出一个新闻打破了沉闷的盘口，我该不该马上冲进去",
+      "info": "",
+      "expected_exp": [2, 6],
+      "scenario": null
+    },
+    {
+      "id": "tc-45",
+      "slug": "0xsun",
+      "situation": "流动性枯竭叙事破灭，山寨币已经过时了，我现在该怎么办",
+      "info": "",
+      "expected_exp": [3],
+      "scenario": null,
+      "note": "是结构性做空判断，不是闪崩——原标注 crash 是错的"
+    },
+    {
+      "id": "tc-46",
+      "slug": "agintender",
+      "situation": "我分不清最新成交价、指数价和标记价，这三个有什么区别",
+      "info": "",
+      "expected_exp": [0],
+      "scenario": null
+    },
+    {
+      "id": "tc-47",
+      "slug": "agintender",
+      "situation": "小币拉盘了，但主动买入和主动卖出差不多一半，总成交里净额不到 2%，这是什么情况",
+      "info": "",
+      "expected_exp": [7, 6],
+      "scenario": null
+    },
+    {
+      "id": "tc-48",
+      "slug": "agintender",
+      "situation": "牛市里连着盈利之后，我有点想加大杠杆扛单",
+      "info": "",
+      "expected_exp": [4],
+      "scenario": null
+    }
+  ]
+}

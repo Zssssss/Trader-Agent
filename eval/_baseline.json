@@ -1,0 +1,1794 @@
+{
+ "n_cases": 48,
+ "L1": {
+  "hit@1": 0.9787,
+  "hit@3": 1.0,
+  "hit@6": 1.0,
+  "mrr": 0.9894,
+  "neg_fp": 0.0,
+  "per": [
+   {
+    "id": "tc-01",
+    "slug": "thankucrypto",
+    "n_exp": 6,
+    "expected": [
+     0
+    ],
+    "hits": [
+     0
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "资金量跨过千万级别后，山寨日内短线的单笔滑点开始吃掉核心利润"
+   },
+   {
+    "id": "tc-02",
+    "slug": "thankucrypto",
+    "n_exp": 6,
+    "expected": [
+     7,
+     1
+    ],
+    "hits": [
+     1,
+     7
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "BTC 跌破日线 MA120 的阴跌行情，或窄幅震荡均线尚未收敛的磨人阶段"
+   },
+   {
+    "id": "tc-03",
+    "slug": "thankucrypto",
+    "n_exp": 6,
+    "expected": [
+     3
+    ],
+    "hits": [
+     3
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "重大宏观事件（CPI/PPI/利率决议）公布前夕，持仓带杠杆"
+   },
+   {
+    "id": "tc-04",
+    "slug": "thankucrypto",
+    "n_exp": 6,
+    "expected": [
+     4
+    ],
+    "hits": [
+     4
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "开新合约单，或高波动时段持仓，或账户离整数目标只差一点"
+   },
+   {
+    "id": "tc-05",
+    "slug": "thankucrypto",
+    "n_exp": 6,
+    "expected": [
+     5
+    ],
+    "hits": [
+     5
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "一年内抓到一两波大行情、账户利润显著放大之后"
+   },
+   {
+    "id": "tc-06",
+    "slug": "thankucrypto",
+    "n_exp": 6,
+    "expected": [
+     2
+    ],
+    "hits": [
+     2
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "想买一个山寨币时，市场上没有交易员提及，却有一堆 KOL 大力讲融资故事"
+   },
+   {
+    "id": "tc-07",
+    "slug": "thankucrypto",
+    "n_exp": 6,
+    "expected": [
+     6
+    ],
+    "hits": [
+     6
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "账户增长停滞在小级别（如 20 万买车坎）且带着负债或用生活费做合约；每天拿不出 8 小时研究盯盘"
+   },
+   {
+    "id": "tc-08",
+    "slug": "thankucrypto",
+    "n_exp": 6,
+    "expected": [
+     8
+    ],
+    "hits": [
+     8
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "日线大周期均线出现缠绕收敛、多周期共振的位置"
+   },
+   {
+    "id": "tc-09",
+    "slug": "vida_bwe",
+    "n_exp": 6,
+    "expected": [
+     0,
+     1
+    ],
+    "hits": [
+     0,
+     1
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "持有大额资产的交易所被黑客攻击（是被盗而非挪用），且行业其他交易所已提供援助、宏观流动性充裕时"
+   },
+   {
+    "id": "tc-10",
+    "slug": "vida_bwe",
+    "n_exp": 6,
+    "expected": [
+     1
+    ],
+    "hits": [
+     1
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "交易所出事时需要紧急提现，且单笔提现金额很大（数百万美元级）"
+   },
+   {
+    "id": "tc-11",
+    "slug": "vida_bwe",
+    "n_exp": 6,
+    "expected": [
+     2
+    ],
+    "hits": [
+     2
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "为了吃高资金费率套利利息而把大量资金长期放在单一交易所时"
+   },
+   {
+    "id": "tc-12",
+    "slug": "vida_bwe",
+    "n_exp": 6,
+    "expected": [
+     4
+    ],
+    "hits": [
+     4
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "持有裸空头寸且行情反向走、亏损逼近自己的心理疼痛阈值时（他的阈值是10万美元）"
+   },
+   {
+    "id": "tc-13",
+    "slug": "vida_bwe",
+    "n_exp": 6,
+    "expected": [
+     3
+    ],
+    "hits": [
+     3
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "交易所/平台新上线有重大消息面或上币效应驱动的新标的（如新币上所瞬间）"
+   },
+   {
+    "id": "tc-14",
+    "slug": "michael-liu",
+    "n_exp": 6,
+    "expected": [
+     0
+    ],
+    "hits": [
+     0
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "准备冲任何一个 Meme 币/土狗之前，尤其是刚听到故事、准备下单时"
+   },
+   {
+    "id": "tc-15",
+    "slug": "michael-liu",
+    "n_exp": 6,
+    "expected": [
+     1
+    ],
+    "hits": [
+     1
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "在链上一级半/土狗里怀疑遇到阴毛庄、流水盘 Dev，或看到早期大额分散转账、同源资金钱包时"
+   },
+   {
+    "id": "tc-16",
+    "slug": "michael-liu",
+    "n_exp": 6,
+    "expected": [
+     2
+    ],
+    "hits": [
+     2
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "一个 Meme 第一波热度不错，随后回调，想判断能否走二段主升浪时"
+   },
+   {
+    "id": "tc-17",
+    "slug": "michael-liu",
+    "n_exp": 6,
+    "expected": [
+     3
+    ],
+    "hits": [
+     3
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "从链上 Meme 切换到二级山寨/合约，或准备交易二级山寨时"
+   },
+   {
+    "id": "tc-18",
+    "slug": "michael-liu",
+    "n_exp": 6,
+    "expected": [
+     4
+    ],
+    "hits": [
+     4
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "旧龙头已经走完主升浪并破位、大趋势破了，上方全是套牢盘和卸杠杆筹码时"
+   },
+   {
+    "id": "tc-19",
+    "slug": "wallstreet0name",
+    "n_exp": 6,
+    "expected": [
+     2
+    ],
+    "hits": [
+     2
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "市场暴跌并进入清杠杆阶段，而自己准备重新加杠杆或抢反弹时。"
+   },
+   {
+    "id": "tc-20",
+    "slug": "wallstreet0name",
+    "n_exp": 6,
+    "expected": [
+     0
+    ],
+    "hits": [
+     0
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "图表中同时出现多个互相冲突的指标，或交易计划建立在“市场必须按我的画线走”的假设上时。"
+   },
+   {
+    "id": "tc-21",
+    "slug": "wallstreet0name",
+    "n_exp": 6,
+    "expected": [
+     1
+    ],
+    "hits": [
+     1
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "出现开仓冲动，尤其 1H 或 5 分钟信号与周线、日线方向不一致时。"
+   },
+   {
+    "id": "tc-22",
+    "slug": "wallstreet0name",
+    "n_exp": 6,
+    "expected": [
+     7,
+     3
+    ],
+    "hits": [
+     7,
+     3
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "持仓观点被市场走势打破的瞬间（价格跌破自己预设的止损位/逻辑失效点），且账户处于浮亏状态"
+   },
+   {
+    "id": "tc-23",
+    "slug": "wallstreet0name",
+    "n_exp": 6,
+    "expected": [
+     8
+    ],
+    "hits": [
+     8
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "黄金、白银、原油等大宗商品经历巨幅震荡、杠杆被集中清洗的阶段，价格尚未在4小时级别企稳"
+   },
+   {
+    "id": "tc-24",
+    "slug": "wallstreet0name",
+    "n_exp": 6,
+    "expected": [
+     4
+    ],
+    "hits": [
+     4
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "想猜顶做空美股大盘或核心科技龙头，或者核心标的已经下跌、回撤 20%–30% 时。"
+   },
+   {
+    "id": "tc-25",
+    "slug": "yourquantguy",
+    "n_exp": 6,
+    "expected": [
+     0
+    ],
+    "hits": [
+     0
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "跨所价差、期现基差或新闻/时间差机会出现，且交易两腿可执行、预期收敛路径能够计算"
+   },
+   {
+    "id": "tc-26",
+    "slug": "yourquantguy",
+    "n_exp": 6,
+    "expected": [
+     2
+    ],
+    "hits": [
+     2
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "准备在中小衍生品平台执行异常高收益套利，并计划把较大资金留在平台"
+   },
+   {
+    "id": "tc-27",
+    "slug": "yourquantguy",
+    "n_exp": 6,
+    "expected": [
+     4
+    ],
+    "hits": [
+     4
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "Polymarket 盘口被单一巨鲸明显砸偏或拉偏，或者 Pre-IPO 基金同时呈现高估值、高管理"
+   },
+   {
+    "id": "tc-28",
+    "slug": "yourquantguy",
+    "n_exp": 6,
+    "expected": [
+     3
+    ],
+    "hits": [
+     3
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "期权市场出现可由 call spread 与 put spread 组合处理的定价错位，并计划构建 "
+   },
+   {
+    "id": "tc-29",
+    "slug": "yourquantguy",
+    "n_exp": 6,
+    "expected": [
+     7
+    ],
+    "hits": [
+     7
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "套利开仓过程中，当前场所的对冲流动性开始枯竭（如他开到约 $4.5m notional 时已无做市商"
+   },
+   {
+    "id": "tc-30",
+    "slug": "yourquantguy",
+    "n_exp": 6,
+    "expected": [
+     7
+    ],
+    "hits": [
+     7
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "套利开仓过程中，当前场所的对冲流动性开始枯竭（如他开到约 $4.5m notional 时已无做市商"
+   },
+   {
+    "id": "tc-31",
+    "slug": "web3feng",
+    "n_exp": 6,
+    "expected": [
+     2,
+     6
+    ],
+    "hits": [
+     2,
+     6
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "准备对盲盒、链上土狗等机会下重手，并且可以核对真实中奖率、当前赔率和最坏亏损时；例如真实中奖率仅 1"
+   },
+   {
+    "id": "tc-32",
+    "slug": "web3feng",
+    "n_exp": 6,
+    "expected": [
+     4
+    ],
+    "hits": [
+     4
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "全网进入 FOMO、情绪一致喊某个标的“起飞”，且价格已经明显透支涨幅时；或准备上杠杆但尚未明确风险"
+   },
+   {
+    "id": "tc-33",
+    "slug": "web3feng",
+    "n_exp": 6,
+    "expected": [
+     7
+    ],
+    "hits": [
+     7
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "市场存在规则缝隙时——资金费率、跨所价差、打新锁价、稳定币生息等制度性套利窗口"
+   },
+   {
+    "id": "tc-34",
+    "slug": "web3feng",
+    "n_exp": 6,
+    "expected": [
+     1
+    ],
+    "hits": [
+     1
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "个人或小团队资金有限，而目标市场需要微秒级执行、存在大资金重兵把守的主流做市红海时；应转而筛选容量较"
+   },
+   {
+    "id": "tc-35",
+    "slug": "xiaomu",
+    "n_exp": 6,
+    "expected": [
+     3
+    ],
+    "hits": [
+     3
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "异常大体量庄家持续拉盘妖币后，期现价差与持仓量出现显眼背离，合约持仓名义价值与持仓量曲线的贴合度异常"
+   },
+   {
+    "id": "tc-36",
+    "slug": "xiaomu",
+    "n_exp": 6,
+    "expected": [
+     4
+    ],
+    "hits": [
+     4
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "账户已经积累可落袋的较大盈利，但后续仍存在动用本金、全部盈利或单押单一市场与资产的风险。"
+   },
+   {
+    "id": "tc-37",
+    "slug": "xiaomu",
+    "n_exp": 6,
+    "expected": [
+     7
+    ],
+    "hits": [
+     7
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "市场把某上游环节（如存储）当周期股压估值，但它的需求已被下游成长股（如英伟达/AI算力）直接锁定时"
+   },
+   {
+    "id": "tc-38",
+    "slug": "xiaomu",
+    "n_exp": 6,
+    "expected": [
+     5
+    ],
+    "hits": [
+     5
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "加密市场进入枯水期、赚钱效应明显转弱，而美股或港股出现可验证的时代主线，同时USDT至港卡、再至美港"
+   },
+   {
+    "id": "tc-39",
+    "slug": "xiaomu",
+    "n_exp": 6,
+    "expected": [
+     8
+    ],
+    "hits": [
+     8
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "一个行业的产能提前数年（当年+未来两年）全部卖完，且卖方还能对已售订单追溯加价、不给钱不发货"
+   },
+   {
+    "id": "tc-40",
+    "slug": "17zxhold",
+    "n_exp": 6,
+    "expected": [
+     6,
+     0
+    ],
+    "hits": [
+     6,
+     0
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "山寨币在拉升过程中反复插针，尤其是每次要拉盘前先向下扎 10-30 个点，或日内随机出现 20-40"
+   },
+   {
+    "id": "tc-41",
+    "slug": "17zxhold",
+    "n_exp": 6,
+    "expected": [
+     7
+    ],
+    "hits": [
+     7
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "开的单出现浮亏、方向与预期反向，或价格已经越过自己设定的止损位"
+   },
+   {
+    "id": "tc-42",
+    "slug": "17zxhold",
+    "n_exp": 6,
+    "expected": [
+     8
+    ],
+    "hits": [
+     8
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "账户浮盈累积到一定规模，或行情出现退潮、牛尾熊初迹象，或交易所账户里资金占比过高"
+   },
+   {
+    "id": "tc-43",
+    "slug": "0xsun",
+    "n_exp": 6,
+    "hits": [],
+    "hit": false,
+    "rr": 1.0,
+    "negative": true
+   },
+   {
+    "id": "tc-44",
+    "slug": "0xsun",
+    "n_exp": 6,
+    "expected": [
+     2,
+     6
+    ],
+    "hits": [
+     2,
+     6
+    ],
+    "hit": true,
+    "hit_pos": 1,
+    "rr": 0.5,
+    "negative": false,
+    "top_trigger": "某个新赛道突然爆发、项目多到眼花缭乱、概念繁杂琐碎无法入手时"
+   },
+   {
+    "id": "tc-45",
+    "slug": "0xsun",
+    "n_exp": 6,
+    "expected": [
+     3
+    ],
+    "hits": [
+     3
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "流动性枯竭、叙事破灭阶段，且标的是非全流通、非新币、叙事过时的山寨币时"
+   },
+   {
+    "id": "tc-46",
+    "slug": "agintender",
+    "n_exp": 6,
+    "expected": [
+     0
+    ],
+    "hits": [
+     0
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "准备开永续合约仓位，但还分不清最新成交价、指数价、标记价三者的区别（尤其是不知道强平按哪个价算）"
+   },
+   {
+    "id": "tc-47",
+    "slug": "agintender",
+    "n_exp": 6,
+    "expected": [
+     7,
+     6
+    ],
+    "hits": [
+     7,
+     6
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "小币拉盘但主动买卖比例接近对半（各占约 48%~51%），净额占总成交不足 2%"
+   },
+   {
+    "id": "tc-48",
+    "slug": "agintender",
+    "n_exp": 6,
+    "expected": [
+     4
+    ],
+    "hits": [
+     4
+    ],
+    "hit": true,
+    "hit_pos": 0,
+    "rr": 1.0,
+    "negative": false,
+    "top_trigger": "牛市里连续盈利、胜率明显提高之后，产生加大杠杆或扛单的冲动"
+   }
+  ]
+ },
+ "L2": {
+  "route_acc": 1.0,
+  "bind_acc": 1.0,
+  "n": 7,
+  "per": [
+   {
+    "id": "tc-03",
+    "expected": "macro",
+    "route": "macro",
+    "route_ok": true,
+    "route_scores": {
+     "macro": 3.0,
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    },
+    "bind": "macro",
+    "bind_ok": true,
+    "bind_hits": 2
+   },
+   {
+    "id": "tc-08",
+    "expected": "breakout",
+    "route": "breakout",
+    "route_ok": true,
+    "route_scores": {
+     "breakout": 1.0,
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "crash": 0.0
+    },
+    "bind": "breakout",
+    "bind_ok": true,
+    "bind_hits": 2
+   },
+   {
+    "id": "tc-09",
+    "expected": "exchange",
+    "route": "exchange",
+    "route_ok": true,
+    "route_scores": {
+     "exchange": 3.0,
+     "depeg": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    },
+    "bind": "exchange",
+    "bind_ok": true,
+    "bind_hits": 6
+   },
+   {
+    "id": "tc-10",
+    "expected": "exchange",
+    "route": "exchange",
+    "route_ok": true,
+    "route_scores": {
+     "exchange": 2.0,
+     "depeg": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    },
+    "bind": "exchange",
+    "bind_ok": true,
+    "bind_hits": 3
+   },
+   {
+    "id": "tc-16",
+    "expected": "breakout",
+    "route": "breakout",
+    "route_ok": true,
+    "route_scores": {
+     "breakout": 8.0,
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "crash": 0.0
+    },
+    "bind": "breakout",
+    "bind_ok": true,
+    "bind_hits": 8
+   },
+   {
+    "id": "tc-19",
+    "expected": "crash",
+    "route": "crash",
+    "route_ok": true,
+    "route_scores": {
+     "crash": 1.5,
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0
+    },
+    "bind": "crash",
+    "bind_ok": true,
+    "bind_hits": 2
+   },
+   {
+    "id": "tc-40",
+    "expected": "liquidation",
+    "route": "liquidation",
+    "route_ok": true,
+    "route_scores": {
+     "liquidation": 3.0,
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    },
+    "bind": "liquidation",
+    "bind_ok": true,
+    "bind_hits": 3
+   }
+  ]
+ },
+ "L2b": {
+  "pos_acc": 1.0,
+  "bind_acc": 1.0,
+  "neg_acc": 1.0,
+  "n_pos": 15,
+  "n_neg": 6,
+  "per": [
+   {
+    "id": "sc-01",
+    "text": "我的 USDT 好像不值 1 美元了，能换回来吗",
+    "expected": "depeg",
+    "route": "depeg",
+    "route_ok": true,
+    "bind": "depeg",
+    "bind_ok": true,
+    "hits": 4,
+    "scores": {
+     "depeg": 2.5,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "sc-02",
+    "text": "币安现在提不出来钱了，我的余额还在里面",
+    "expected": "exchange",
+    "route": "exchange",
+    "route_ok": true,
+    "bind": "exchange",
+    "bind_ok": true,
+    "hits": 4,
+    "scores": {
+     "exchange": 2.5,
+     "depeg": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "sc-03",
+    "text": "刚才那根针直接插下去 15 个点",
+    "expected": "liquidation",
+    "route": "liquidation",
+    "route_ok": true,
+    "bind": "liquidation",
+    "bind_ok": true,
+    "hits": 3,
+    "scores": {
+     "liquidation": 1.5,
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "sc-04",
+    "text": "明天非农数据出来怎么办",
+    "expected": "macro",
+    "route": "macro",
+    "route_ok": true,
+    "bind": "macro",
+    "bind_ok": true,
+    "hits": 2,
+    "scores": {
+     "macro": 2.5,
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "sc-05",
+    "text": "灰度那边又流入了一笔",
+    "expected": "etf",
+    "route": "etf",
+    "route_ok": true,
+    "bind": "etf",
+    "bind_ok": true,
+    "hits": 2,
+    "scores": {
+     "etf": 2.5,
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "sc-06",
+    "text": "横盘了三个多月，昨天终于放量突破新高了",
+    "expected": "breakout",
+    "route": "breakout",
+    "route_ok": true,
+    "bind": "breakout",
+    "bind_ok": true,
+    "hits": 4,
+    "scores": {
+     "breakout": 3.0,
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "sc-07",
+    "text": "毫无预兆直接暴跌，瀑布一样跌下来了",
+    "expected": "crash",
+    "route": "crash",
+    "route_ok": true,
+    "bind": "crash",
+    "bind_ok": true,
+    "hits": 3,
+    "scores": {
+     "crash": 2.0,
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0
+    }
+   },
+   {
+    "id": "sc-08",
+    "text": "我怀疑我的合约要爆仓了",
+    "expected": "liquidation",
+    "route": "liquidation",
+    "route_ok": true,
+    "bind": "liquidation",
+    "bind_ok": true,
+    "hits": 3,
+    "scores": {
+     "liquidation": 3.5,
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "sc-09",
+    "text": "交易所说暂停提现了，是不是要暴雷",
+    "expected": "exchange",
+    "route": "exchange",
+    "route_ok": true,
+    "bind": "exchange",
+    "bind_ok": true,
+    "hits": 4,
+    "scores": {
+     "exchange": 5.0,
+     "depeg": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "sc-10",
+    "text": "刚爆了一个大阴线，很多人的仓被穿了",
+    "expected": "liquidation",
+    "route": "liquidation",
+    "route_ok": true,
+    "bind": "liquidation",
+    "bind_ok": true,
+    "hits": 3,
+    "scores": {
+     "liquidation": 2.0,
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "sc-11",
+    "text": "日本央行突然加息了",
+    "expected": "macro",
+    "route": "macro",
+    "route_ok": true,
+    "bind": "macro",
+    "bind_ok": true,
+    "hits": 2,
+    "scores": {
+     "macro": 4.0,
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "sc-12",
+    "text": "这轮已经杀杠杆杀得很惨了",
+    "expected": "crash",
+    "route": "crash",
+    "route_ok": true,
+    "bind": "crash",
+    "bind_ok": true,
+    "hits": 2,
+    "scores": {
+     "crash": 1.0,
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0
+    }
+   },
+   {
+    "id": "sc-13",
+    "text": "Meme 第一波涨完了在回调，想做二段",
+    "expected": "breakout",
+    "route": "breakout",
+    "route_ok": true,
+    "bind": "breakout",
+    "bind_ok": true,
+    "hits": 5,
+    "scores": {
+     "breakout": 3.0,
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "sc-14",
+    "text": "机构配置盘在加仓这个赛道",
+    "expected": "etf",
+    "route": "etf",
+    "route_ok": true,
+    "bind": "etf",
+    "bind_ok": true,
+    "hits": 4,
+    "scores": {
+     "etf": 2.5,
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "sc-15",
+    "text": "算法稳定币的锚定失效了",
+    "expected": "depeg",
+    "route": "depeg",
+    "route_ok": true,
+    "bind": "depeg",
+    "bind_ok": true,
+    "hits": 3,
+    "scores": {
+     "depeg": 2.0,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "sc-n1",
+    "text": "我想算一下我的仓位规模",
+    "expected": null,
+    "route": null,
+    "route_ok": true,
+    "bind": null,
+    "bind_ok": true,
+    "hits": 1,
+    "scores": {
+     "etf": 0.5,
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "sc-n2",
+    "text": "帮我复盘一下昨天那笔交易做得怎么样",
+    "expected": null,
+    "route": null,
+    "route_ok": true,
+    "bind": null,
+    "bind_ok": true,
+    "hits": 0,
+    "scores": {
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "sc-n3",
+    "text": "我该选哪个交易所",
+    "expected": null,
+    "route": null,
+    "route_ok": true,
+    "bind": null,
+    "bind_ok": true,
+    "hits": 1,
+    "scores": {
+     "exchange": 0.5,
+     "depeg": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "sc-n4",
+    "text": "这家公司值不值得买",
+    "expected": null,
+    "route": null,
+    "route_ok": true,
+    "bind": null,
+    "bind_ok": true,
+    "hits": 0,
+    "scores": {
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "sc-n5",
+    "text": "家里装修要花多少钱合适",
+    "expected": null,
+    "route": null,
+    "route_ok": true,
+    "bind": null,
+    "bind_ok": true,
+    "hits": 0,
+    "scores": {
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "sc-n6",
+    "text": "我朋友推荐我一个一级项目，怎么参与",
+    "expected": null,
+    "route": null,
+    "route_ok": true,
+    "bind": null,
+    "bind_ok": true,
+    "hits": 0,
+    "scores": {
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    }
+   }
+  ]
+ },
+ "L2c": {
+  "pos_acc": 1.0,
+  "bind_acc": 1.0,
+  "neg_acc": 1.0,
+  "n_pos": 17,
+  "n_neg": 7,
+  "per": [
+   {
+    "id": "ho-01",
+    "text": "我的 UST 从 1 块掉到 0.6 了，这还能拿回来吗",
+    "expected": "depeg",
+    "route": "depeg",
+    "route_ok": true,
+    "bind": "depeg",
+    "bind_ok": true,
+    "hits": 1,
+    "scores": {
+     "depeg": 2.0,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "ho-02",
+    "text": "币圈最大的交易所说要暂停提币了，大家都在往外撤",
+    "expected": "exchange",
+    "route": "exchange",
+    "route_ok": true,
+    "bind": "exchange",
+    "bind_ok": true,
+    "hits": 2,
+    "scores": {
+     "exchange": 1.5,
+     "depeg": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "ho-03",
+    "text": "价格突然往下插了一根，杠杆全爆了",
+    "expected": "liquidation",
+    "route": "liquidation",
+    "route_ok": true,
+    "bind": "liquidation",
+    "bind_ok": true,
+    "hits": 2,
+    "scores": {
+     "liquidation": 1.5,
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "ho-04",
+    "text": "今晚美国公布通胀数据，仓位还开着",
+    "expected": "macro",
+    "route": "macro",
+    "route_ok": true,
+    "bind": "macro",
+    "bind_ok": true,
+    "hits": 4,
+    "scores": {
+     "macro": 3.0,
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "ho-05",
+    "text": "有消息说某只 ETF 通过了，要进多少",
+    "expected": "etf",
+    "route": "etf",
+    "route_ok": true,
+    "bind": "etf",
+    "bind_ok": true,
+    "hits": 2,
+    "scores": {
+     "etf": 2.5,
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "ho-06",
+    "text": "憋了半年终于突破前高了",
+    "expected": "breakout",
+    "route": "breakout",
+    "route_ok": true,
+    "bind": "breakout",
+    "bind_ok": true,
+    "hits": 5,
+    "scores": {
+     "breakout": 3.5,
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "ho-07",
+    "text": "半夜突然来消息，全市场直接崩了",
+    "expected": "crash",
+    "route": "crash",
+    "route_ok": true,
+    "bind": "crash",
+    "bind_ok": true,
+    "hits": 2,
+    "scores": {
+     "crash": 1.0,
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0
+    }
+   },
+   {
+    "id": "ho-08",
+    "text": "保证金快被吃光了，要不要平掉",
+    "expected": "liquidation",
+    "route": "liquidation",
+    "route_ok": true,
+    "bind": "liquidation",
+    "bind_ok": true,
+    "hits": 5,
+    "scores": {
+     "liquidation": 2.5,
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "ho-09",
+    "text": "我的余额在交易所里卡着，转不出来",
+    "expected": "exchange",
+    "route": "exchange",
+    "route_ok": true,
+    "bind": "exchange",
+    "bind_ok": true,
+    "hits": 4,
+    "scores": {
+     "exchange": 2.5,
+     "depeg": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "ho-11",
+    "text": "降息落地了",
+    "expected": "macro",
+    "route": "macro",
+    "route_ok": true,
+    "bind": "macro",
+    "bind_ok": true,
+    "hits": 1,
+    "scores": {
+     "macro": 2.0,
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "ho-12",
+    "text": "这轮杀得太狠了，很多人的仓位被清掉",
+    "expected": "crash",
+    "route": "crash",
+    "route_ok": true,
+    "bind": "crash",
+    "bind_ok": true,
+    "hits": 4,
+    "scores": {
+     "crash": 2.0,
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0
+    }
+   },
+   {
+    "id": "ho-13",
+    "text": "机构在配置盘上砸盘，把价格砸下去了",
+    "expected": "etf",
+    "route": "etf",
+    "route_ok": true,
+    "bind": "etf",
+    "bind_ok": true,
+    "hits": 4,
+    "scores": {
+     "etf": 2.5,
+     "crash": 0.5,
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "breakout": 0.0
+    }
+   },
+   {
+    "id": "ho-14",
+    "text": "震荡了大半年，昨天开始放量往上走了",
+    "expected": "breakout",
+    "route": "breakout",
+    "route_ok": true,
+    "bind": "breakout",
+    "bind_ok": true,
+    "hits": 3,
+    "scores": {
+     "breakout": 1.5,
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "ho-15",
+    "text": "交易所被盗了，币被转走了",
+    "expected": "exchange",
+    "route": "exchange",
+    "route_ok": true,
+    "bind": "exchange",
+    "bind_ok": true,
+    "hits": 2,
+    "scores": {
+     "exchange": 1.0,
+     "depeg": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "ho-16",
+    "text": "爆仓的太多了，插针那一下清了一批",
+    "expected": "liquidation",
+    "route": "liquidation",
+    "route_ok": true,
+    "bind": "liquidation",
+    "bind_ok": true,
+    "hits": 2,
+    "scores": {
+     "liquidation": 4.0,
+     "crash": 0.5,
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0
+    }
+   },
+   {
+    "id": "ho-17",
+    "text": "美联储要缩表了",
+    "expected": "macro",
+    "route": "macro",
+    "route_ok": true,
+    "bind": "macro",
+    "bind_ok": true,
+    "hits": 2,
+    "scores": {
+     "macro": 4.0,
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "ho-18",
+    "text": "刚放量突破箱体上沿",
+    "expected": "breakout",
+    "route": "breakout",
+    "route_ok": true,
+    "bind": "breakout",
+    "bind_ok": true,
+    "hits": 3,
+    "scores": {
+     "breakout": 2.5,
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "ho-10",
+    "text": "稳定币现在都在往池子里搬，TVL 涨得很快",
+    "expected": null,
+    "route": null,
+    "route_ok": true,
+    "bind": null,
+    "bind_ok": true,
+    "hits": 1,
+    "scores": {
+     "depeg": 1.0,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "ho-n1",
+    "text": "帮我看看这个币的基本面怎么样",
+    "expected": null,
+    "route": null,
+    "route_ok": true,
+    "bind": null,
+    "bind_ok": true,
+    "hits": 0,
+    "scores": {
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "ho-n2",
+    "text": "止损应该设几个点比较合适",
+    "expected": null,
+    "route": null,
+    "route_ok": true,
+    "bind": null,
+    "bind_ok": true,
+    "hits": 0,
+    "scores": {
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "ho-n3",
+    "text": "我现在仓位太重了，想减一点",
+    "expected": null,
+    "route": null,
+    "route_ok": true,
+    "bind": null,
+    "bind_ok": true,
+    "hits": 0,
+    "scores": {
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "ho-n4",
+    "text": "交易所手续费怎么算的",
+    "expected": null,
+    "route": null,
+    "route_ok": true,
+    "bind": null,
+    "bind_ok": true,
+    "hits": 1,
+    "scores": {
+     "exchange": 0.5,
+     "depeg": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "ho-n5",
+    "text": "我该定闹钟还是定闹钟",
+    "expected": null,
+    "route": null,
+    "route_ok": true,
+    "bind": null,
+    "bind_ok": true,
+    "hits": 0,
+    "scores": {
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    }
+   },
+   {
+    "id": "ho-n6",
+    "text": "跟单群说这个能翻十倍",
+    "expected": null,
+    "route": null,
+    "route_ok": true,
+    "bind": null,
+    "bind_ok": true,
+    "hits": 0,
+    "scores": {
+     "depeg": 0.0,
+     "exchange": 0.0,
+     "liquidation": 0.0,
+     "macro": 0.0,
+     "etf": 0.0,
+     "breakout": 0.0,
+     "crash": 0.0
+    }
+   }
+  ]
+ },
+ "L3": null
+}
